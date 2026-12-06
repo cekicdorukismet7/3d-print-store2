@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b12">
+  <meta name="description" content="FuturePrint — kişiye özel 3D baskı ürünleri, masaüstü aksesuarları ve dekorasyon.">
+  <title>FuturePrint | 3D Baskı Atölyesi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><script src="products.js" defer></script><script src="script.js" defer></script>
+</head>
+<body>
+<header class="header"><a class="logo" href="#top"><span class="logo-icon">F</span><span>FUTURE<span class="logo-light">PRINT</span><small>3D PRINT STUDIO</small></span></a>
+  <button class="menu-btn" id="menuToggle" aria-label="Menüyü aç" aria-expanded="false">☰</button>
+  <nav id="mainNav"><a href="#products">Ürünler</a><a href="#custom">Kişiye özel</a><a href="#about">Hakkımızda</a><a href="#contact">İletişim</a></nav>
+  <button class="cart-trigger" id="openCart" aria-label="Sepeti aç"><span>Sepet</span><b id="cartCount">0</b></button>
+</header>
+<main id="top">
+  <section class="hero wrap"><div class="hero-copy"><div class="kicker"><i></i> TASARIM • TEKNOLOJİ • ÜRETİM</div><h1>Fikrini al,<br><em>katman katman</em><br>gerçeğe dönüştür.</h1><p>Günlük yaşamına renk katan 3D baskı ürünleri. Koleksiyonluk hareketli figürlerden kişiye özel hediyelere kadar, atölyemizden çıkan tasarımları keşfet.</p><div class="hero-actions"><a class="btn primary" href="#products">Ürünleri keşfet <span>↗</span></a><a class="btn secondary" href="#custom">Özel üretim iste</a></div><div class="hero-stats"><div><b>3D</b><span>Katmanlı üretim</span></div><div><b>Özel</b><span>Kişiselleştirilebilir</span></div><div><b>PLA</b><span>Malzeme seçeneği</span></div></div></div>
+    <div class="hero-visual"><div class="visual-halo"></div><div class="visual-frame"><div class="frame-top"><span>FUTUREPRINT / LAB</span><span class="live-dot">● LIVE</span></div><div class="hero-object"><div class="hero-ring ring1"></div><div class="hero-ring ring2"></div><div class="hero-cube"></div></div><div class="frame-bottom"><span>IDEA → OBJECT</span><span>001 / 020</span></div></div><span class="float-label label-a">MADE LAYER BY LAYER</span><span class="float-label label-b">YOUR IDEA, OUR PRINT ↗</span></div>
+  </section>
+  <div class="marquee"><div>FUTUREPRINT <b>✳</b> 3D BASKI <b>✳</b> KİŞİYE ÖZEL TASARIM <b>✳</b> ÖZENLİ ÜRETİM <b>✳</b> FUTUREPRINT <b>✳</b> 3D BASKI <b>✳</b></div></div>
+  <section class="catalog wrap" id="products"><div class="section-head"><div><div class="kicker">ÜRÜN KOLEKSİYONU</div><h2>Keşfet. Beğen. <em>Sipariş ver.</em></h2></div><p>Bir ürüne tıklayarak ayrı ürün sayfasında fotoğrafları, özellikleri ve sipariş seçeneklerini görüntüleyebilirsin.</p></div>
+    <div class="toolbar"><label class="searchbox"><span>⌕</span><input id="searchInput" type="search" placeholder="Ürün ara..." aria-label="Ürün ara"></label><div class="filters" id="filters"><button class="filter active" data-filter="all">Tümü</button><button class="filter" data-filter="oyuncak">Hareketli oyuncak</button><button class="filter" data-filter="aksesuar">Aksesuar</button><button class="filter" data-filter="masaustu">Masaüstü</button><button class="filter" data-filter="dekorasyon">Dekorasyon</button><button class="filter" data-filter="hediye">Hediye</button></div><label class="sortbox"><span>Sırala</span><select id="sortSelect"><option value="featured">Öne çıkanlar</option><option value="price-asc">Fiyat: artan</option><option value="price-desc">Fiyat: azalan</option><option value="name">İsme göre</option></select></label></div>
+    <div class="result-line"><span id="resultCount">Ürünler</span><span>Fiyatlar kargo hariçtir.</span></div><div class="product-grid" id="productGrid" aria-live="polite"></div><div class="empty-state" id="emptyState" hidden>Bu aramayla eşleşen ürün bulunamadı.</div>
+  </section>
+  <section class="custom-section" id="custom"><div class="wrap custom-inner"><div class="custom-art"><div class="grid-lines"></div><div class="custom-plus">+</div><span>YOUR IDEA / OUR WORKSHOP</span></div><div class="custom-copy"><div class="kicker">KİŞİYE ÖZEL ÜRETİM</div><h2>Aklındaki ürün<br><em>gerçek olabilir.</em></h2><p>İsme özel anahtarlık, farklı renklerde masaüstü aksesuarı veya kendi 3D modelin... İhtiyacını anlat, üretim için birlikte değerlendirelim.</p><a class="btn primary" id="customWhatsApp" href="#">Özel sipariş oluştur ↗</a></div></div></section>
+  <section class="about wrap" id="about"><div class="kicker">FUTUREPRINT ATÖLYESİ</div><h2>Fikirlerden fiziksel<br><em>ürünlere.</em></h2><p>FuturePrint, 3D baskı teknolojisini işlevsel ve dekoratif tasarımlarla buluşturur. Ürün ölçüleri ve üretim süreleri modele ve baskı ayarlarına göre değişebilir. Sipariş öncesinde tüm detayları birlikte netleştiririz.</p></section>
+  <section class="contact wrap" id="contact"><div><div class="kicker">BİZİMLE İLETİŞİME GEÇ</div><h2>Bir fikrin mi var?</h2><p>Ürünler ve özel üretim hakkında WhatsApp üzerinden bize yaz.</p></div><a class="btn primary" id="contactWhatsApp" href="#">WhatsApp'tan yaz ↗</a></section>
+</main>
+<footer class="footer"><a class="logo" href="#top"><span class="logo-icon">F</span><span>FUTURE<span class="logo-light">PRINT</span><small>3D PRINT STUDIO</small></span></a><span>© <b id="year"></b> FuturePrint</span><a href="#top">Yukarı çık ↑</a></footer>
+
+<div class="overlay" id="productOverlay" hidden><div class="overlay-backdrop" data-close-product></div><section class="product-dialog" role="dialog" aria-modal="true" aria-labelledby="detailName"><button class="close-btn" data-close-product aria-label="Kapat">×</button><div id="productDetail"></div></section></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Alışveriş sepeti" aria-hidden="true"><div class="drawer-head"><div><span class="kicker">FUTUREPRINT</span><h2>Sepetin</h2></div><button class="close-btn" id="closeCart" aria-label="Sepeti kapat">×</button></div><div class="cart-items" id="cartItems"></div><div class="cart-footer"><div class="cart-total"><span>Ara toplam</span><b id="cartTotal">0 TL</b></div><small>Kargo ücreti dahil değildir. Son tutar sipariş onayında netleşir.</small><button class="btn primary full" id="checkoutButton">WhatsApp ile siparişi tamamla ↗</button><button class="text-btn" id="continueShopping">Alışverişe devam et</button></div></aside><div class="cart-scrim" id="cartScrim" hidden></div>
+</body></html>

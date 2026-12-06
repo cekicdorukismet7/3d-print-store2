@@ -1,0 +1,7 @@
+FUTUREPRINT – GÖRSEL NOTU
+
+Bu sürümde ürün fotoğrafları kullanıcı tarafından bu konuşmada yüklenen “3B Baskılı Ürünler Kataloğu(1).png” dosyasından ayrı ayrı kırpılmıştır. Her katalog görseli images/catalog-01.webp ile images/catalog-20.webp arasında yerel dosya olarak saklanır.
+
+Görseller tek bir kolaj olarak kullanılmaz; ürün kartlarında ve ürün detay ekranında ayrı dosyalar halinde gösterilir. Fotoğraflar referans/örnek sunum görselleridir; ürünün gerçek baskı rengi ve ölçüsü siparişe göre değişebilir.
+
+Fotoğrafların sahibi ve ticari kullanım izinleri kullanıcı tarafından teyit edilmelidir.
